@@ -21,7 +21,9 @@ export function AuthProvider({ children }) {
   };
 
   return (
-    <AuthContext.Provider value={{ customer, token, role, login, logout }}>
+    <AuthContext.Provider
+      value={{ customer, token, role, login, logout }}
+    >
       {children}
     </AuthContext.Provider>
   );

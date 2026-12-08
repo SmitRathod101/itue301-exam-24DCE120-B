@@ -177,3 +177,25 @@ select {
 .cancel-button:hover {
   background: #b52b27;
 }
+
+
+.success-message {
+  color: #16803c;
+  background: #e5f7eb;
+  padding: 12px;
+  border-radius: 6px;
+  margin-top: 15px;
+}
+
+.error-message {
+  color: #c62828;
+  background: #ffebee;
+  padding: 12px;
+  border-radius: 6px;
+  margin-top: 15px;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

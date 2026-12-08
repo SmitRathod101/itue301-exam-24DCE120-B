@@ -35,18 +35,18 @@ function LoginPage() {
         <label>Email</label>
         <input
           type="email"
-          placeholder="Enter email"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
+          placeholder="Enter email"
           required
         />
 
         <label>Password</label>
         <input
           type="password"
-          placeholder="Enter password"
           value={password}
           onChange={(e) => setPassword(e.target.value)}
+          placeholder="Enter password"
           required
         />
 

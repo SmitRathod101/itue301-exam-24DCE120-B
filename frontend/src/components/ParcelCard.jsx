@@ -1,5 +1,6 @@
 
 function ParcelCard({
+  _id,
   trackingId,
   destinationCity,
   weightKg,
@@ -20,9 +21,12 @@ function ParcelCard({
     <div className="parcel-card">
       <div className="parcel-header">
         <h3>{trackingId}</h3>
+
         <span
           className="status-pill"
-          style={{ backgroundColor: statusColors[status] || "#777" }}
+          style={{
+            backgroundColor: statusColors[status] || "#777"
+          }}
         >
           {status}
         </span>
