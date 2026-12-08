@@ -9,6 +9,8 @@ require("dotenv").config({
 
 const connectDB = require("./config/db");
 
+require("./listeners/parcelListener");
+
 const requestLogger = require("./middleware/requestLogger");
 const notFound = require("./middleware/notFound");
 const errorHandler = require("./middleware/errorHandler");
@@ -16,6 +18,7 @@ const errorHandler = require("./middleware/errorHandler");
 const authRoutes = require("./routes/authRoutes");
 const hubRoutes = require("./routes/hubRoutes");
 const parcelRoutes = require("./routes/parcelRoutes");
+const cacheRoutes = require("./routes/cacheRoutes");
 
 const app = express();
 
@@ -33,6 +36,7 @@ app.get("/", (req, res) => {
 app.use("/api/v1/auth", authRoutes);
 app.use("/api/v1/hubs", hubRoutes);
 app.use("/api/v1/parcels", parcelRoutes);
+app.use("/api/v1/cache", cacheRoutes);
 
 app.use(notFound);
 app.use(errorHandler);
